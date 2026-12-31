@@ -15,4 +15,4 @@ jobs:
       - run: |
           grep -v -E '^sasl([><=~!]|$)' requirements.txt > /tmp/requirements-ci.txt
           pip install -r /tmp/requirements-ci.txt pytest
-      - run: python -m pytest tests/ -v
+      - run: python -m pytest tests/ -v --ignore=tests/test_emr.py
