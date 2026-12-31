@@ -110,7 +110,7 @@ Upload any CSV dataset, ask questions like *"Show monthly revenue trend by regio
 
 ```bash
 # Clone
-git clone https://github.com/amjathhussain31/Data-Agent.git
+git clone https://github.com/Prahulsanjay14/Data-Agent.git
 cd Data-Agent
 
 # Install
@@ -131,7 +131,7 @@ Access at `http://localhost:8501`
 
 ```bash
 # On EC2 instance
-git clone https://github.com/amjathhussain31/Data-Agent.git ~/data_agent
+git clone https://github.com/Prahulsanjay14/Data-Agent.git ~/data_agent
 cd ~/data_agent
 pip install -r requirements.txt
 
