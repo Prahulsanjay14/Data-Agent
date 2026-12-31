@@ -1,3 +1,5 @@
+![DataMind Agent Architecture](preview_01_datamind.png)
+
 # DataMind Agent
 
 **AI-Powered Enterprise Data Analytics Platform**
@@ -5,6 +7,12 @@
 Transform natural language questions into actionable business insights — powered by AWS Bedrock, LangGraph, and the Model Context Protocol (MCP).
 
 ---
+
+## My Contributions
+
+- Architected a 12-node LangGraph agent on AWS Bedrock (Claude 3 Haiku) converting natural language to SQL via DuckDB/S3, with DynamoDB memory and PII/SQL-injection guardrails, validated with 31 automated tests.
+- Delivered an interactive 8-chart Plotly dashboard with multi-turn conversation memory for non-technical business users.
+
 
 ## Overview
 
